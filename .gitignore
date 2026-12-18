@@ -1,7 +1,32 @@
+# Build
 .gradle/
 build/
+out/
 .idea/
 *.iml
-out/
+
+# Logs and jars
 *.log
-forwarding.secret
+*.jar
+
+# Secrets: generated locally, never commit
+proxy/forwarding.secret
+servers/*/config/paper-global.yml
+
+# Proxy runtime
+proxy/logs/
+proxy/plugins/*
+!proxy/plugins/.gitkeep
+
+# Backend runtime
+servers/*/world*/
+servers/*/logs/
+servers/*/cache/
+servers/*/libraries/
+servers/*/versions/
+servers/*/eula.txt
+servers/*/usercache.json
+servers/*/banned-*.json
+servers/*/ops.json
+servers/*/whitelist.json
+servers/*/plugins/.paper-remapped/
